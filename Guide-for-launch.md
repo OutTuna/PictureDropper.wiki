@@ -1,27 +1,26 @@
 Welcome to the PictureDropper wiki!
 
 
-**Requirements:**
-
-**pip install discord.py**
-
-**pip install aiogram**
-
-**pip install telegram**
-
+**Set settings in config.py**
 
 # Windows:
-Don't Forget about **config.py**
 1. WIN+R and cmd
 2. cd PictureDropper
-3. python -m venv
+3. python -m venv venv
 4. cd venv
 5. cd Scrpits
-6. activate.bat
-7. python bot.py
+6. cd ..\\..\
+7. activate.bat
+8. pip install discord.py
+9. pip install aiogram
+10. python RUNME.py
 
 # Linux :
-1. CTRL+T
+1. CTRL+ALT+T
 2. cd PictureDropper
-3. python3 bot.py
+3. python3 -m venv venv
+4. source venv/bin/activate
+5. pip install discord.py
+6. pip install aiogram
+7. python RUNME.py
     
