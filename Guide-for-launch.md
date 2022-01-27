@@ -9,8 +9,8 @@ Welcome to the PictureDropper wiki!
 3. python -m venv venv
 4. cd venv
 5. cd Scrpits
-6. cd ..\\..\
-7. activate.bat
+6. activate.bat
+7. cd ..\\..\
 8. pip install discord.py
 9. pip install aiogram
 10. python RUNME.py
