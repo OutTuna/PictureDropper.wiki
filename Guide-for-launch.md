@@ -1,7 +1,9 @@
 Welcome to the PictureDropper wiki!
 
 
-**Set settings in config.py**
+# Configure
+1. Rename example_config.ini -> config.ini
+2. Set settings
 
 # Windows:
 1. WIN+R and cmd
